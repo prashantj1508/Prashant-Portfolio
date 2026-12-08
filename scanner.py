@@ -68,6 +68,7 @@ def main():
 
     # Skip before 9:15 AM or after 3:15 PM IST
     if (now.hour == 9 and now.minute < 15) or now.hour < 9 or now.hour > 15 or (now.hour == 15 and now.minute > 15):
+        send_telegram(f"🧪 <b>GitHub Cloud Test OK!</b> ({time_str} IST) — Ready for 9:15 AM market open.")
         print("Outside NSE market hours.")
         return
 
