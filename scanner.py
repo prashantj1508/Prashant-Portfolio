@@ -4,7 +4,7 @@ import pandas as pd
 import yfinance as yf
 from datetime import datetime
 
-TELEGRAM_BOT_TOKEN = "PASTE_YOUR_BOT_TOKEN_HERE"
+TELEGRAM_BOT_TOKEN = "9180552756:AAEVWaXzlNFov5COa9yUHqXm1nwc__XbRco"
 TELEGRAM_CHAT_ID = "5140205255"
 
 MIN_ADX = 28.0
